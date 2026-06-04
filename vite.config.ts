@@ -5,6 +5,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/ACFT/',
   plugins: [
     react(),
     tailwindcss(),
@@ -18,7 +19,7 @@ export default defineConfig({
         short_name: 'ACFT Tracker',
         description:
           'Track push-ups, plank, two-mile run, and deadlift toward your ACFT goals.',
-        start_url: '/',
+        start_url: '/ACFT/',
         display: 'standalone',
         background_color: '#0b0f14',
         theme_color: '#0b0f14',
